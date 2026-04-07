@@ -35,5 +35,9 @@ export function generarReporte(estado: EstadoMatricula): string {
       return `${estado.estudiante.nombre} tiene la matrícula suspendida. Motivo: ${estado.motivoSuspension}.`;
     case "FINALIZADA":
       return `${estado.estudiante.nombre} ha finalizado con una nota media de ${estado.notaMedia}.`;
+    default: {
+      const comprobacionExhaustiva: never = estado;
+      throw new Error(`Estado no manejado: ${comprobacionExhaustiva}`);
+    }
   }
 }
