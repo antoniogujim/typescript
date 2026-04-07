@@ -2,8 +2,8 @@
   // Visit https://aka.ms/tsconfig to read more about this file
   "compilerOptions": {
     // File Layout
-    "rootDir": "./modulo-1/src",   // Se debe cambiar dependiendo de donde queramos compilar
-    "outDir": "./modulo-1/dist",   // Se debe cambiar dependiendo de donde queramos compilar
+    //"rootDir": "./modulo-1/src",   // Se debe cambiar dependiendo de donde queramos compilar
+    "outDir": "./modulo-2/dist",
 
     // Environment Settings
     // See also https://aka.ms/tsconfig/module
